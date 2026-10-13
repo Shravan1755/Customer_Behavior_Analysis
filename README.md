@@ -44,6 +44,3 @@ Built a complete **Python → MySQL → Power BI** analytics pipeline that trans
 
 **Skills:** `Python` `SQL` `MySQL` `Power BI` `Pandas` `NumPy` `EDA` `Data Cleaning` `Feature Engineering` `Customer Segmentation` `Business Analytics` `Data Visualization`
 
-Refine the README further
-
-- Add a recruiter-ready project title
